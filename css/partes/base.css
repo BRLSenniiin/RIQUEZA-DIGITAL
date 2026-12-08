@@ -1,0 +1,53 @@
+/* ══ base.css — Base do site: fontes, reset, cores (:root) e corpo da página. ══
+   A ORDEM dos arquivos em css/site.css importa (regras de baixo vencem as de cima). */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root {
+  --ink:       #0a0904;
+  --ink2:      #12100a;
+  --ink3:      #1c1910;
+  --ink4:      #252018;
+  --ink5:      #2e2920;
+  --gold:      #c9983a;
+  --goldLt:    #e8c06a;
+  --goldDim:   #7a5a1a;
+  --goldFaint: #c9983a18;
+  --cream:     #f0e8d0;
+  --creamDim:  #a09070;
+  --creamMut:  #504030;
+  --teal:      #2a8a7a;
+  --tealLt:    #40c0a8;
+  --tealFaint: #2a8a7a18;
+  --red:       #c04030;
+  --redFaint:  #c0403018;
+  --border:    #2e2920;
+  --borderGold:#c9983a33;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--ink);
+  color: var(--cream);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+body::before {
+  content:'';
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background-image:
+    radial-gradient(ellipse 80% 60% at 50% -10%, #c9983a12 0%, transparent 55%),
+    repeating-linear-gradient(0deg, transparent, transparent 3px, #c9983a04 3px, #c9983a04 4px);
+}
+
+.shell { position:relative; z-index:1; display:flex; min-height:100vh; }
+

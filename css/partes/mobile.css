@@ -1,0 +1,40 @@
+/* ══ mobile.css — Ajustes de celular das partes acima (o menu do celular está em menu-gaveta.css). ══
+   A ORDEM dos arquivos em css/site.css importa (regras de baixo vencem as de cima). */
+/* ─── MOBILE ─── */
+@media (max-width: 768px) {
+  .shell { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; position: relative; }
+  .sb-nav { display: none; }
+  .sidebar.mob-open .sb-nav { display: block; }
+  .mob-toggle {
+    display: flex;
+    padding: 12px 20px;
+    background: none;
+    border: none;
+    color: var(--gold);
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    border-top: 1px solid var(--border);
+  }
+  .hero { padding: 40px 24px 36px; }
+  .section, .ppage-hero, .ppage-topics-section, .ppage-roadmap, .ppage-resources, .ppage-next { padding-left: 24px; padding-right: 24px; }
+  .ppage-monetize { margin: 0 24px; }
+  .portais-grid { grid-template-columns: 1fr; }
+  .footer { padding: 32px 24px; flex-direction: column; align-items: flex-start; }
+  .mapa-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.tag {
+  display: inline-block;
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 2px;
+  padding: 2px 8px;
+  border: 1px solid var(--goldDim);
+  color: var(--gold);
+  text-transform: uppercase;
+}
+.divider-gold { border: none; height: 1px; background: linear-gradient(90deg, var(--goldDim), transparent); margin: 20px 0; }
+

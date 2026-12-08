@@ -1,0 +1,14 @@
+COMO CRIAR UM PORTAL NOVO (receita completa)
+
+Portal SIMPLES (só cartão + tópicos, sem abas):
+  1) dados/portais.js: copie um bloco de portal e troque id, emoji, name, desc, lead, tags e topics.
+  2) partes/menu-lateral.js: copie uma linha <a class="sb-link" ...> e troque o id/nome.
+  3) Copie modelos/pagina-de-portal.html para a pasta principal como <id>.html e troque as marcas.
+  Pronto: não precisa de pasta em paginas/.
+
+Portal COM ABAS (conteúdo longo):
+  Faça os 3 passos acima e mais:
+  4) Crie a pasta paginas/<id>/abas/.
+  5) Copie o estrutura.js de um portal parecido (ex.: paginas/ia/estrutura.js) para paginas/<id>/estrutura.js e ajuste topo, abas, ativa e fim.
+  6) Para cada aba, copie modelos/nova-aba.js para paginas/<id>/abas/<aba>.js.
+  7) paginas/lista.js: acrescente o id do portal na lista.

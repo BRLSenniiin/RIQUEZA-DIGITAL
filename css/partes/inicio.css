@@ -1,0 +1,218 @@
+/* ══ inicio.css — Estrutura principal, página inicial (hero, cadeia, mapa, grade de portais). ══
+   A ORDEM dos arquivos em css/site.css importa (regras de baixo vencem as de cima). */
+/* ─── MAIN ─── */
+.main { flex: 1; min-width: 0; }
+
+/* ─── VIEW SYSTEM ─── */
+.view { display: none; }
+.view.active { display: block; }
+
+/* ─── HERO ─── */
+.hero {
+  padding: 80px 60px 60px;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content:'';
+  position:absolute;
+  bottom:0; left:60px; right:60px;
+  height:1px;
+  background: linear-gradient(90deg, transparent, var(--goldDim), transparent);
+}
+.hero-eyebrow {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(48px, 6vw, 80px);
+  font-weight: 300;
+  line-height: 1.0;
+  color: var(--cream);
+  margin-bottom: 8px;
+}
+.hero-title em { font-style: italic; color: var(--goldLt); }
+.hero-sub {
+  font-size: 14px;
+  color: var(--creamDim);
+  max-width: 540px;
+  line-height: 1.7;
+  margin-bottom: 36px;
+  font-weight: 300;
+}
+
+/* ─── ROADMAP CHAIN ─── */
+.chain {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-bottom: 40px;
+}
+.chain-step { display: flex; align-items: center; gap: 0; }
+.chain-node {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--goldLt);
+  padding: 5px 12px;
+  border: 1px solid var(--goldDim);
+  background: var(--goldFaint);
+  white-space: nowrap;
+  animation: chainAppear 0.4s ease both;
+}
+.chain-arrow { color: var(--goldDim); font-size: 11px; padding: 0 4px; }
+@keyframes chainAppear {
+  from { opacity:0; transform:translateY(6px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+.hero-stats { display: flex; gap: 32px; flex-wrap: wrap; }
+.hero-stat-n {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: var(--goldLt);
+  line-height: 1;
+}
+.hero-stat-l {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--creamMut);
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/* ─── SECTION ─── */
+.section { padding: 48px 60px; border-bottom: 1px solid var(--border); }
+.section-header { margin-bottom: 28px; }
+.section-eyebrow {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  font-weight: 300;
+  color: var(--cream);
+  line-height: 1.1;
+}
+.section-title em { font-style: italic; color: var(--goldLt); }
+
+/* ─── MAPA ─── */
+.mapa-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+.mapa-card {
+  background: var(--ink3);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--goldDim);
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-decoration: none;
+}
+.mapa-card:hover { border-top-color: var(--gold); background: var(--ink4); transform: translateY(-2px); }
+.mapa-card-q { font-size: 12px; color: var(--creamDim); margin-bottom: 6px; font-weight: 300; }
+.mapa-card-dest {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--goldLt);
+  margin-bottom: 8px;
+}
+.mapa-card-link { font-size: 10px; letter-spacing: 2px; color: var(--gold); text-transform: uppercase; }
+
+/* ─── PORTAIS GRID ─── */
+.portais-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+}
+.portal-card { background: var(--ink2); padding: 0; transition: background 0.2s; }
+.portal-card:hover { background: var(--ink3); }
+.portal-btn {
+  width: 100%;
+  text-align: left;
+  padding: 20px 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'Space Grotesk', sans-serif;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  color: var(--cream);
+}
+.portal-emoji { font-size: 22px; flex-shrink: 0; padding-top: 2px; }
+.portal-info { flex: 1; }
+.portal-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--goldLt);
+  margin-bottom: 3px;
+  line-height: 1.1;
+}
+.portal-desc { font-size: 11px; color: var(--creamDim); line-height: 1.5; font-weight: 300; }
+.portal-count {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  color: var(--creamMut);
+  margin-top: 6px;
+  letter-spacing: 1px;
+}
+.portal-arrow { color: var(--goldDim); font-size: 12px; align-self: center; transition: transform 0.2s; }
+.portal-card.open .portal-arrow { transform: rotate(180deg); color: var(--gold); }
+.portal-card-complete { border-left: 2px solid var(--gold); }
+.portal-count-complete {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  color: var(--gold);
+  margin-top: 6px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+.portal-body { display: none; padding: 0 22px 20px 58px; border-top: 1px solid var(--border); }
+.portal-body.open { display: block; }
+.portal-topics {
+  list-style: none;
+  padding-top: 14px;
+  columns: 2;
+  column-gap: 20px;
+}
+.portal-topics li {
+  font-size: 12px;
+  color: var(--creamDim);
+  padding: 4px 0;
+  border-bottom: 1px solid var(--border);
+  break-inside: avoid;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1.4;
+}
+.portal-topics li::before { content: '→'; color: var(--goldDim); font-size: 10px; flex-shrink: 0; }
+.portal-topics li:last-child { border-bottom: none; }
+.portal-monetize {
+  margin-top: 14px;
+  padding: 10px 14px;
+  background: var(--goldFaint);
+  border-left: 2px solid var(--goldDim);
+  font-size: 11px;
+  color: var(--creamDim);
+  line-height: 1.6;
+}
+.portal-monetize strong { color: var(--gold); }
+

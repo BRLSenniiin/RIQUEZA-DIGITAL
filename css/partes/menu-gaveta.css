@@ -1,0 +1,36 @@
+/* ══ menu-gaveta.css — Menu lateral: gaveta no celular, recolher no desktop e campo de busca (prefixo sb-). ══
+   A ORDEM dos arquivos em css/site.css importa (regras de baixo vencem as de cima). */
+/* ─── NAVEGAÇÃO LATERAL: gaveta no celular, recolhível no desktop (sb-) ─── */
+.sidebar{transition:width .22s ease}
+.sb-collapse{position:absolute;top:14px;right:12px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;background:transparent;border:1px solid var(--border);color:var(--creamMut);cursor:pointer;z-index:2;transition:all .15s;padding:0}
+.sb-collapse:hover{border-color:var(--goldDim);color:var(--goldLt)}
+.sb-collapse:focus-visible,.sb-open:focus-visible,.sb-sbtn:focus-visible,.sb-clear:focus-visible,.mob-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.sb-topbar,.sb-backdrop{display:none}
+.mob-toggle{display:none}
+.sb-open,.sb-sbtn{display:inline-flex;align-items:center;gap:8px;background:var(--ink2);border:1px solid var(--goldDim);color:var(--goldLt);font-family:'Space Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:9px 14px;cursor:pointer;transition:all .15s}
+.sb-open:hover,.sb-sbtn:hover{background:var(--goldFaint);border-color:var(--gold)}
+.sb-search input{padding:8px 30px 8px 32px}
+.sb-clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--creamMut);cursor:pointer;font-size:16px;line-height:1;padding:4px 7px;display:none}
+.sb-clear:hover{color:var(--goldLt)}
+.sb-search.has-q .sb-clear{display:block}
+.sb-empty{padding:18px 20px;font-size:12px;color:var(--creamMut);line-height:1.6}
+@media (min-width:769px){
+  body.sb-collapsed .sidebar{width:0;border-right:none;visibility:hidden;overflow:hidden}
+  body.sb-collapsed .sb-topbar{display:block;position:fixed;top:12px;left:12px;z-index:90}
+  body.sb-collapsed .sb-top-t,body.sb-collapsed .sb-sbtn{display:none}
+}
+@media (max-width:768px){
+  .sb-topbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:80;height:50px;padding:0 12px;background:var(--ink2);border-bottom:1px solid var(--border)}
+  .sb-open{padding:8px 12px}
+  .sb-top-t{flex:1;min-width:0;font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:600;color:var(--goldLt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sb-sbtn{padding:8px 10px}
+  .sidebar{position:fixed;top:0;left:0;bottom:0;width:min(86vw,320px);height:100%;z-index:100;display:flex;flex-direction:column;transform:translateX(-102%);visibility:hidden;transition:transform .22s ease,visibility 0s .22s}
+  .sidebar.mob-open{transform:none;visibility:visible;box-shadow:12px 0 40px #000b;transition:transform .22s ease,visibility 0s}
+  .sb-nav{display:block}
+  .sb-collapse{display:none}
+  .mob-toggle{display:flex;order:-1;align-self:stretch;align-items:center;justify-content:space-between;padding:14px 20px;background:var(--ink3);border:none;border-bottom:1px solid var(--border);color:var(--gold);font-family:'Space Mono',monospace;font-size:10px;letter-spacing:3px;cursor:pointer}
+  .sb-backdrop{display:block;position:fixed;inset:0;background:#0a0904b3;z-index:90;opacity:0;pointer-events:none;transition:opacity .2s}
+  body.sb-drawer .sb-backdrop{opacity:1;pointer-events:auto}
+  body.sb-drawer{overflow:hidden}
+}
+@media (prefers-reduced-motion:reduce){.sidebar,.sidebar.mob-open,.sb-backdrop{transition:none}}

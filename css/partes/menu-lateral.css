@@ -1,0 +1,94 @@
+/* ══ menu-lateral.css — Menu lateral (sidebar) — versão original. ══
+   A ORDEM dos arquivos em css/site.css importa (regras de baixo vencem as de cima). */
+/* ─── SIDEBAR ─── */
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--ink2);
+  border-right: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--goldDim) transparent;
+}
+.sidebar::-webkit-scrollbar { width: 3px; }
+.sidebar::-webkit-scrollbar-thumb { background: var(--goldDim); }
+
+.sb-logo {
+  padding: 24px 20px 20px;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+}
+.sb-logo:hover .sb-logo-name { color: var(--gold); }
+.sb-logo-mark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: var(--goldDim);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.sb-logo-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--goldLt);
+  line-height: 1.1;
+  transition: color 0.2s;
+}
+
+.sb-search {
+  margin: 12px 14px;
+  position: relative;
+}
+.sb-search input {
+  width: 100%;
+  background: var(--ink3);
+  border: 1px solid var(--border);
+  border-radius: 0;
+  color: var(--cream);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+  padding: 8px 12px 8px 32px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.sb-search input:focus { border-color: var(--goldDim); }
+.sb-search input::placeholder { color: var(--creamMut); }
+.sb-search-icon {
+  position: absolute;
+  left: 10px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--creamMut);
+  font-size: 12px;
+}
+
+.sb-nav { padding: 8px 0 24px; }
+.sb-section-label {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--creamMut);
+  padding: 14px 20px 4px;
+  text-transform: uppercase;
+}
+.sb-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 20px;
+  font-size: 12px;
+  color: var(--creamDim);
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.15s;
+  border-left: 2px solid transparent;
+}
+.sb-link:hover, .sb-link.active {
+  color: var(--goldLt);
+  background: var(--goldFaint);
+  border-left-color: var(--gold);
+}
+.sb-link .sb-emoji { width: 18px; text-align: center; font-size: 13px; flex-shrink: 0; }
+

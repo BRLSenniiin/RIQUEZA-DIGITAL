@@ -1,0 +1,16 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   css/site.css — LISTA dos arquivos de estilo do site
+   Todas as páginas (.html) carregam só este arquivo, e ele puxa os de css/partes/ NESTA ORDEM.
+   A ORDEM IMPORTA: regras de baixo vencem as de cima. Para um estilo novo, crie um arquivo em css/partes/ e acrescente uma linha no fim.
+   ══════════════════════════════════════════════════════════════════════════ */
+@import url('partes/base.css');
+@import url('partes/menu-lateral.css');
+@import url('partes/inicio.css');
+@import url('partes/pagina-de-portal.css');
+@import url('partes/mobile.css');
+@import url('partes/abas-e-componentes.css');
+@import url('partes/fichas.css');
+@import url('partes/inicio-dinamico.css');
+@import url('partes/central-estrategia.css');
+@import url('partes/menu-gaveta.css');
+@import url('partes/carregamento.css');

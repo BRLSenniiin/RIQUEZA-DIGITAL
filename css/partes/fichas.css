@@ -1,0 +1,74 @@
+/* ══ fichas.css — Fichas longas interativas (hg-*), barra de progresso e utilitários dos "Mergulhos". ══
+   A ORDEM dos arquivos em css/site.css importa (regras de baixo vencem as de cima). */
+/* ===== HG: fichas longas interativas (escopo .hg-*) ===== */
+.hg-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:22px;max-width:900px}
+.hg-card{background:var(--ink3);border:1px solid var(--border);border-left:3px solid var(--gold);overflow:hidden}
+.hg-head{padding:18px 22px 14px;background:linear-gradient(180deg,var(--ink4),var(--ink3));border-bottom:1px solid var(--border)}
+.hg-meta{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-family:'Space Mono',monospace;font-size:8px;letter-spacing:2px;color:var(--goldDim);text-transform:uppercase}
+.hg-meta b{color:var(--gold);font-weight:400}
+.hg-title{font-family:'Cormorant Garamond',serif;font-size:23px;line-height:1.25;font-weight:600;color:var(--goldLt);margin:8px 0 10px}
+.hg-lead{font-size:13px;line-height:1.75;color:var(--cream);border-left:2px solid var(--tealLt);background:var(--tealFaint);padding:10px 14px;margin:0 0 12px}
+.hg-tools{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.hg-btn{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:1.5px;text-transform:uppercase;color:var(--goldLt);background:transparent;border:1px solid var(--borderGold);padding:5px 9px;cursor:pointer}
+.hg-btn:hover{background:var(--goldFaint)}
+.hg-btn.on{background:var(--goldFaint);border-color:var(--gold)}
+.hg-prog{flex:1;min-width:120px;height:3px;background:var(--ink5);position:relative;margin-left:6px}
+.hg-prog i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--tealLt);transition:width .25s}
+.hg-prog-txt{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:1px;color:var(--creamDim)}
+.hg-toc{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.hg-toc button{font-size:11px;color:var(--creamDim);background:var(--ink2);border:1px solid var(--border);padding:4px 9px;cursor:pointer;text-align:left}
+.hg-toc button:hover{color:var(--goldLt);border-color:var(--borderGold)}
+.hg-sec{border-top:1px solid var(--border)}
+.hg-sec>summary{list-style:none;cursor:pointer;padding:13px 22px;display:flex;align-items:center;gap:12px;font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--cream)}
+.hg-sec>summary::-webkit-details-marker{display:none}
+.hg-sec>summary:hover{background:var(--ink4)}
+.hg-num{flex:none;width:24px;height:24px;border:1px solid var(--goldDim);color:var(--gold);font-family:'Space Mono',monospace;font-size:10px;display:flex;align-items:center;justify-content:center}
+.hg-sec[open]>summary .hg-num{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.hg-chev{margin-left:auto;color:var(--goldDim);font-size:11px;transition:transform .2s}
+.hg-sec[open]>summary .hg-chev{transform:rotate(90deg)}
+.hg-body{padding:2px 22px 18px 58px;font-size:14px;line-height:1.95;color:#d9d0b6}
+.hg-body p{margin:0 0 14px}
+.hg-body strong{color:var(--goldLt);font-weight:600}
+.hg-u{color:var(--cream);border-bottom:2px solid var(--gold);padding-bottom:1px}
+.hg-off .hg-u{border-bottom-color:transparent}
+.hg-body ul{margin:0 0 14px;padding-left:18px}.hg-body li{margin:0 0 6px}
+.hg-key{margin:4px 0 16px;padding:11px 14px;background:var(--goldFaint);border:1px solid var(--borderGold);border-left:3px solid var(--gold);color:var(--cream);font-size:13.5px;line-height:1.8}
+.hg-key:before{content:"IDEIA-CHAVE";display:block;font-family:'Space Mono',monospace;font-size:8px;letter-spacing:2px;color:var(--gold);margin-bottom:4px}
+.hg-fig{margin:6px 0 18px}
+.hg-slot{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;min-height:130px;border:1px dashed var(--goldDim);background:repeating-linear-gradient(45deg,var(--ink2),var(--ink2) 10px,var(--ink3) 10px,var(--ink3) 20px);color:var(--creamDim);cursor:pointer;text-align:center;padding:14px}
+.hg-slot:hover{border-color:var(--gold);color:var(--goldLt)}
+.hg-slot b{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:2px;font-weight:400;color:var(--gold)}
+.hg-slot span{font-size:11px;max-width:460px;line-height:1.5}
+.hg-slot img{display:block;max-width:100%;height:auto}
+.hg-fig.has-img .hg-slot{border:1px solid var(--border);background:var(--ink2);padding:0;min-height:0}
+.hg-fig figcaption{font-size:11px;color:var(--creamDim);margin-top:6px;line-height:1.5}
+.hg-check{list-style:none;padding:0;margin:0 0 6px}
+.hg-check li{margin:0 0 6px}
+.hg-check label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;padding:8px 10px;background:var(--ink2);border:1px solid var(--border);font-size:13px;line-height:1.6;color:var(--cream)}
+.hg-check input{margin-top:5px;accent-color:#40c0a8}
+.hg-check input:checked+span{color:var(--creamDim);text-decoration:line-through}
+.hg-q{margin:0 0 10px;border:1px solid var(--border);background:var(--ink2)}
+.hg-q>summary{cursor:pointer;list-style:none;padding:9px 12px;font-size:13px;color:var(--goldLt)}
+.hg-q>summary::-webkit-details-marker{display:none}
+.hg-q>summary:before{content:"? ";color:var(--tealLt);font-family:'Space Mono',monospace}
+.hg-q div{padding:0 12px 11px;font-size:13px;line-height:1.75;color:var(--cream)}
+@media(max-width:600px){.hg-body{padding-left:22px}.hg-head{padding:16px}.hg-sec>summary{padding:12px 16px;font-size:16px}.hg-title{font-size:20px}}
+
+
+/* ─── PROGRESS BAR (linha do tempo / marcos com barra) ─── */
+.ec-bar-group { margin-top: 20px; display: flex; flex-direction: column; gap: 14px; }
+.ec-bar-row { display: flex; flex-direction: column; gap: 5px; }
+.ec-bar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.ec-bar-label { font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 1px; color: var(--goldLt); text-transform: uppercase; }
+.ec-bar-note { font-size: 11px; color: var(--creamDim); text-align: right; flex-shrink: 0; }
+.ec-bar-track { position: relative; height: 10px; background: var(--ink3); border: 1px solid var(--border); overflow: hidden; }
+.ec-bar-fill { height: 100%; background: linear-gradient(90deg, var(--goldDim), var(--gold)); position: relative; }
+.ec-bar-fill.ec-bar-danger { background: linear-gradient(90deg, var(--red), #d97050); }
+.ec-bar-fill.ec-bar-good { background: linear-gradient(90deg, var(--teal), var(--tealLt)); }
+.ec-bar-pct { font-family: 'Space Mono', monospace; font-size: 9px; color: var(--creamMut); margin-top: 2px; }
+
+/* ─── UTILITÁRIOS MERGULHO (evita repetir inline style em cada seção nova) ─── */
+.mk-section-desc { max-width: 760px; font-size: 13px; color: var(--creamDim); margin: 6px 0 20px; }
+.mk-nav-btn-gold { border-color: var(--gold); background: var(--goldFaint); color: var(--gold); font-weight: 600; }
+
+

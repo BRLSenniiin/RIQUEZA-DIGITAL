@@ -1,0 +1,2 @@
+/* ══ carregamento.css — cursor de espera enquanto uma página/aba é baixada ══ */
+body.carregando,body.carregando *{cursor:progress}
