@@ -1,0 +1,30 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/livros/abas/mk-lv-biblio.js — aba "Biblioteca" do portal Livros
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-lv-biblio">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('livros', 'mk-lv-biblio', `<div class="ec-section mk-section" id="mk-lv-biblio">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">REFERÊNCIAS ESSENCIAIS</div>
+  <div class="section-title">Biblioteca — <em>Frameworks Já Provados Nesta Página, Aplicados a Livros</em></div>
+  <div class="ec-lib-grid">
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">Save the Cat Writes a Novel</div><div class="ec-lib-author">JESSICA BROWN · adaptação do método de Blake Snyder</div><div class="ec-lib-body">A mesma estrutura de 15 batidas já usada no módulo de Roteiro desta página, adaptada para estrutura de romance — útil tanto para ficção quanto para a espinha dorsal narrativa de livros de não-ficção.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">Building a StoryBrand</div><div class="ec-lib-author">DONALD MILLER</div><div class="ec-lib-body">O framework SB7 já citado no módulo de Criação de Conteúdo funciona igualmente bem para estruturar a promessa central de um livro de não-ficção — o leitor como herói, o autor como guia.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">EFA Rate Chart 2026</div><div class="ec-lib-author">EDITORIAL FREELANCERS ASSOCIATION</div><div class="ec-lib-body">A tabela de referência mais atualizada e citada do mercado para custos reais de edição profissional — pesquisa com mais de 1.100 editores freelancers, publicada em 2026.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">Como Escrever Bem</div><div class="ec-lib-author">WILLIAM ZINSSER · 1976 (edições revisadas até 2006)</div><div class="ec-lib-body">O clássico americano sobre clareza em prosa de não-ficção: o exercício dos colchetes para caçar excesso, e a tese de que pensamento confuso e texto confuso são a mesma coisa. Base do módulo Ofício e Clareza.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">Sobre a Escrita</div><div class="ec-lib-author">STEPHEN KING · 2000</div><div class="ec-lib-body">Memórias fundidas com uma caixa de ferramentas prática: a técnica da "porta fechada, porta aberta" para separar rascunho de edição, e o alerta sobre advérbios em verbos de discurso.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">Como Funciona a Ficção</div><div class="ec-lib-author">JAMES WOOD · 2008</div><div class="ec-lib-body">Crítica literária que responde perguntas de escritor com respostas de escritor: estilo indireto livre, o conceito de "estidade" (o detalhe hiperespecífico que faz a ficção parecer real) e a técnica de Flaubert.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">Para Ler Como um Escritor</div><div class="ec-lib-author">FRANCINE PROSE · 2006</div><div class="ec-lib-body">Defende que talento não se ensina, mas a capacidade de editar sim — treinada pela leitura atenta (close reading), linha a linha, de grandes autores como exemplos, não como fórmulas fixas.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">Como Escrever Diálogos</div><div class="ec-lib-author">SILVIA ADELA KOHAN · 2011</div><div class="ec-lib-body">Guia técnico sobre a construção de diálogo narrativo: as sete condições de um diálogo eficaz — intencionalidade, precisão, naturalidade, fluidez, coerência, poder de sugestão e verismo.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">Escrita em Movimento</div><div class="ec-lib-author">NOEMI JAFFE · 2023</div><div class="ec-lib-body">Sete princípios do fazer literário — palavras, simplicidade, consciência narrativa, originalidade, estranhamento, detalhes, experimentação — com a tese de que inspiração é hábito treinado, não dom divino.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">Pensar com as Mãos</div><div class="ec-lib-author">MARÍLIA GARCIA · 2025</div><div class="ec-lib-body">Ensaios sobre escrita como gesto material — cortar, colar, reescrever com as próprias mãos — e sobre como lidar com o impulso de destruir ou perder o próprio trabalho ao longo do processo criativo.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">Notes on Writing Weird Fiction</div><div class="ec-lib-author">H.P. LOVECRAFT · 1933</div><div class="ec-lib-body">O próprio Lovecraft explicando, em texto curto e técnico, seu método de cinco passos para construir um conto de horror cósmico — da sinopse cronológica à atmosfera como objetivo central da ficção estranha.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">📖</div><div><div class="ec-lib-title">H.P. Lovecraft: Contra o Mundo, Contra a Vida</div><div class="ec-lib-author">MICHEL HOUELLEBECQ · 1991</div><div class="ec-lib-body">Biografia crítica com introdução de Stephen King: dissecação da técnica literária de Lovecraft (a "constrição", o ataque direto à narrativa) e da vida real por trás dela — incluindo seus aspectos mais sombrios e documentados.</div></div></div>
+  </div>
+</div>
+</div>
+
+`)
