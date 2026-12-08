@@ -1,0 +1,23 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/ativos/abas/mk-at-stock.js — aba "Stock de Mídia" do portal Criação de Ativos Digitais
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-at-stock">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('ativos', 'mk-at-stock', `<div class="ec-section mk-section" id="mk-at-stock">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">RENDA 100% PASSIVA APÓS O UPLOAD</div>
+  <div class="section-title">Stock de Fotos, Vídeo e Áudio — <em>Banco de Mídia Como Catálogo Crescente</em></div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">Adobe Stock · Shutterstock 2025–2026</div><div class="ec-law-title">Como Funciona o Modelo de Licenciamento de Stock</div><div class="ec-law-body">Compradores adquirem licenças via assinatura mensal ou pacotes de crédito pré-pago, e cada download gera uma comissão para o criador da imagem, vídeo ou áudio. Adobe Stock e Shutterstock são as duas maiores agências, com catálogos de centenas de milhões de arquivos cada. O modelo é de cauda longa: um arquivo individual gera centavos por licença, mas um portfólio de centenas ou milhares de arquivos categorizados corretamente gera renda composta — quanto maior o catálogo, mais chances de aparecer nas buscas dos compradores. Diferente de venda direta, o criador não negocia preço nem atende cliente: sobe o arquivo, a agência cuida de venda, licenciamento e cobrança.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Volume e Nicho</div><div class="ec-law-title">A Matemática do Catálogo — Por Que Volume Importa Mais que Arte</div><div class="ec-law-body">Diferente de fotografia artística, stock fotografia/vídeo é orientada por demanda comercial previsível: imagens de "pessoas trabalhando em escritório moderno", "família feliz cozinhando", "mãos digitando no notebook", "paisagem de negócios genérica" vendem consistentemente porque empresas de marketing precisam delas todos os dias. Criadores que tratam stock como negócio fotografam em lotes temáticos (50–100 fotos de um mesmo conceito numa sessão) em vez de subir fotos avulsas. Áudio de stock (trilhas livres de direitos para vídeos no YouTube e podcasts) e vídeos B-roll (cenas curtas genéricas — natureza, cidade, mãos, objetos) têm demanda crescente acompanhando a explosão de criação de conteúdo em vídeo.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Múltiplas Plataformas</div><div class="ec-law-title">Distribuir em Várias Agências Simultaneamente</div><div class="ec-law-body">A maioria das agências de stock não exige exclusividade — o mesmo arquivo pode ser enviado para Adobe Stock, Shutterstock, iStock, Pond5 (vídeo) e AudioJungle/Envato Elements (áudio) ao mesmo tempo, multiplicando os canais de venda sem trabalho adicional de criação. Ferramentas como o StockSubmitter automatizam o envio do mesmo lote de arquivos para múltiplas plataformas de uma vez, com metadados (título, palavras-chave, categoria) ajustados automaticamente para cada agência. A estratégia de maior retorno: focar esforço de palavras-chave nas mesmas categorias de alta demanda (negócios, saúde, tecnologia, estilo de vida) e distribuir o mesmo arquivo no maior número de agências possível.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Composição do Catálogo</div><div class="ec-law-title">Quanto um Portfólio de Stock Pode Gerar</div><div class="ec-law-body">Um catálogo de 1.000 a 3.000 fotos e clipes bem categorizados, distribuídos nas principais agências, pode gerar entre R$3.000 e R$10.000 por mês de forma passiva após o período inicial de upload — a renda cresce de forma composta enquanto o criador continua adicionando arquivos novos periodicamente. A curva de renda é lenta no início (os primeiros 100–200 arquivos geram pouco enquanto o portfólio ainda não tem volume suficiente para aparecer nas buscas) e acelera conforme o catálogo cresce. Fotógrafos e videomakers que já produzem conteúdo comercial para clientes podem reaproveitar material extra de sessões pagas (fotos não usadas, B-roll sobrando) como entrada de baixo esforço nesse modelo.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ PRINT-ON-DEMAND ═══ -->
+`)

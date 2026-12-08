@@ -1,0 +1,23 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/blogs/abas/mk-bl-perguntas.js — aba "Snippets e Perguntas" do portal Blogs e SEO
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-bl-perguntas">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('blogs', 'mk-bl-perguntas', `<div class="ec-section mk-section" id="mk-bl-perguntas">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">POSIÇÃO ZERO E PEOPLE ALSO ASK</div>
+  <div class="section-title">Featured Snippets e Perguntas — <em>Aparecer Acima do Número 1</em></div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">Fundamento · Featured Snippets</div><div class="ec-law-title">O que é Featured Snippet e Por Que Importa</div><div class="ec-law-body">Featured snippet é o resultado destacado que aparece acima da posição 1 no Google — a posição zero. Recebe 8-12% dos cliques da SERP, mesmo acima do primeiro resultado orgânico. Tipos de snippet: parágrafo (definição ou resposta direta), lista numerada (passos de um processo), lista com marcadores (itens de uma categoria), tabela (comparação de dados). Como estruturar para conquistar: responda a pergunta em 2-3 frases objetivas logo no início do parágrafo após o heading — não depois de 3 parágrafos de introdução. Use listas numeradas para tutoriais. Defina o termo no formato "X é Y que Z" para snippets de definição. Artigos já na posição 3-10 têm alta probabilidade de roubar o featured snippet com reformatação — sem precisar de novos links.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Fundamento · People Also Ask</div><div class="ec-law-title">People Also Ask — Mina de Ouro de Pauta</div><div class="ec-law-body">A caixa People Also Ask (PAA) do Google aparece em 43% de todas as buscas e é uma janela direta para o que a audiência quer saber além da pergunta principal. Como usar: busque sua keyword principal, copie todas as perguntas do PAA, adicione-as como seções H2/H3 no artigo ou crie artigos dedicados para as mais volumosas. Quando você clica em uma pergunta PAA, o Google expande e mostra mais perguntas relacionadas — isso revela uma árvore completa de intenções do usuário. Um artigo que responde 5-8 perguntas do PAA além da keyword principal tem probabilidade 3x maior de capturar featured snippets e ranquear para variações de cauda longa não previstas inicialmente.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The SEO Works · 2024</div><div class="ec-law-title">Perguntas "What is" e "How to" — Volume Real com Dificuldade Baixa</div><div class="ec-law-body">The SEO Works demonstra com dados reais: "How to calculate turnover" tem 590 buscas/mês com dificuldade 50%. "How to calculate corporation tax" tem 390/mês com dificuldade 24%. "What is accrual accounting" tem 720/mês com dificuldade 50%. "What is purchase ledger" tem 480/mês com dificuldade apenas 33%. Para blogs brasileiros: equivalentes em português têm concorrência ainda menor. Estratégia: para cada artigo, identifique 3-5 perguntas que ele responde e use essas perguntas como headings H2/H3. O Google então pode exibir seu artigo tanto para a busca principal quanto para cada uma das perguntas individualmente — multiplicando o alcance de um único artigo.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Fundamento · FAQ Schema</div><div class="ec-law-title">FAQ Schema — Ocupar Mais Espaço na SERP sem Subir de Posição</div><div class="ec-law-body">FAQ Schema é um marcador de dados estruturados que faz o Google exibir perguntas e respostas expansíveis diretamente na SERP, abaixo do seu resultado — ocupando 2-3x mais espaço visual sem sair da posição atual. Implementação no WordPress: plugin Rank Math inclui FAQ Schema nativamente. Adicione uma seção de Perguntas Frequentes no final de cada artigo com 4-6 perguntas e respostas concisas. Use o plugin para marcar com Schema. Resultado: seu resultado na posição 5 ocupa tanto espaço visual quanto o resultado posição 1 sem FAQ Schema. CTR aumenta 20-40% apenas com implementação de FAQ Schema — sem mudança de conteúdo ou link building. É um dos poucos ajustes técnicos com retorno imediato e mensurável.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ══ LINK BUILDING AVANÇADO ══ -->
+`)

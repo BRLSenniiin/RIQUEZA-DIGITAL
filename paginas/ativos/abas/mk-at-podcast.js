@@ -1,0 +1,23 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/ativos/abas/mk-at-podcast.js — aba "Catálogo de Podcast/YouTube" do portal Criação de Ativos Digitais
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-at-podcast">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('ativos', 'mk-at-podcast', `<div class="ec-section mk-section" id="mk-at-podcast">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">O ATIVO QUE TRABALHA ENQUANTO VOCÊ NÃO GRAVA</div>
+  <div class="section-title">Catálogo de Podcast e YouTube — <em>Back-Catalog Como Renda Passiva Real</em></div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">Mercado 2026 · Receita por Visualização</div><div class="ec-law-title">A Diferença Entre Criar Conteúdo e Construir um Catálogo</div><div class="ec-law-body">A maioria das pessoas trata YouTube e podcast como trabalho contínuo: grava, publica, ganha pela audiência daquela semana, repete. Mas vídeos e episódios antigos continuam sendo encontrados via busca, recomendação algorítmica e indicação por anos depois da publicação — um catálogo de 100+ vídeos bem otimizados para SEO de busca gera audiência (e receita de anúncios) recorrente, mesmo em semanas sem publicação nova. No YouTube, o RPM (receita por mil visualizações) no Brasil varia de R$2 a R$25 dependendo do nicho — canais de finanças, tecnologia e negócios têm RPM mais alto porque atraem anunciantes que pagam mais por esse público.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Monetização Multicamada</div><div class="ec-law-title">As Camadas de Receita de um Catálogo de Vídeo/Áudio</div><div class="ec-law-body">Camada 1 — Anúncios da plataforma (YouTube Partner Program, requer 1.000 inscritos + 4.000 horas assistidas nos últimos 12 meses ou 10 milhões de visualizações de Shorts em 90 dias). Camada 2 — Patrocínio direto de marca, negociado por episódio ou pacote de menções, independente do algoritmo. Camada 3 — Newsletter ou produto próprio promovido no episódio, transformando audiência em lista de email ou cliente de outro ativo digital deste portal. Camada 4 — Licenciamento do catálogo: vídeos e clipes de entrevistas podem ser licenciados para outras produções, documentários ou compilações. Criadores que combinam as quatro camadas têm receita mais resiliente a mudanças de algoritmo do que quem depende só da Camada 1.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · SEO de Vídeo</div><div class="ec-law-title">Por Que Conteúdo Evergreen Vale Mais que Conteúdo de Notícia</div><div class="ec-law-body">Vídeos sobre eventos atuais geram pico de audiência imediato mas caem para quase zero em semanas. Vídeos "evergreen" — tutoriais, explicações conceituais, guias completos sobre um tema que não expira ("como fazer X", "o que é Y") — continuam sendo buscados e assistidos anos depois, construindo um catálogo que trabalha de forma cada vez mais passiva. A estratégia de maior retorno de longo prazo: cada novo vídeo deve ser pensado tanto para gerar engajamento imediato quanto para ser encontrável via busca daqui a 2–3 anos. Títulos e descrições otimizados para os termos exatos que o público busca (não títulos só "criativos") são o que sustenta a descoberta orgânica de longo prazo.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Saída e Valuation</div><div class="ec-law-title">Canal e Catálogo Como Ativo Vendável</div><div class="ec-law-body">Canais de YouTube e feeds de podcast com receita recorrente comprovada são comprados e vendidos — Flippa e corretoras especializadas avaliam o catálogo por múltiplo de receita anual (geralmente 24–36x a receita mensal média), de forma similar a sites de conteúdo. O valor não está apenas na audiência atual, mas no catálogo acumulado: um canal com 300 vídeos evergreen bem ranqueados continua gerando visualizações de busca mesmo que o comprador mude o formato. Para criadores que já têm catálogo robusto mas perderam interesse ou tempo para continuar publicando, vender o ativo costuma gerar mais valor de uma vez do que deixá-lo estagnado sem monetizar o trabalho acumulado.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ WEBINAR EVERGREEN ═══ -->
+`)

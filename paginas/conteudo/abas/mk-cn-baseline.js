@@ -1,0 +1,24 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/conteudo/abas/mk-cn-baseline.js — aba "Otimização por Baseline" do portal Criação de Conteúdo
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-cn-baseline">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('conteudo', 'mk-cn-baseline', `<div class="ec-section mk-section" id="mk-cn-baseline">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">THE YOUTUBE FORMULA · DERRAL EVES · CAP. 20</div>
+  <div class="section-title">Otimização por Baseline — <em>Comparar Cada Vídeo Consigo Mesmo, Não com a Média</em></div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">The YouTube Formula · Derral Eves</div><div class="ec-law-title">Baseline por Fonte de Tráfego — Por Que a Média do Canal Todo Engana</div><div class="ec-law-body">Eves alerta que a maioria dos criadores avalia o desempenho de um vídeo comparando com a média geral do canal — um erro que esconde exatamente onde está o problema. Um vídeo pode ter CTR excelente vindo de "Sugeridos" e péssimo vindo de "Busca" — a média geral mascara essa diferença. A recomendação é estabelecer uma baseline separada para cada fonte de tráfego (Sugeridos, Busca, Externo, Notificações), assim como um professor que olha a nota de cada matéria separadamente em vez da média geral, para identificar exatamente qual "matéria" precisa de atenção.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The YouTube Formula · Derral Eves</div><div class="ec-law-title">As Métricas Certas para Construir Sua Baseline</div><div class="ec-law-body">Para cada fonte de tráfego, rastreie quatro métricas: Click-Through Rate (CTR), Impressões, Duração Média de Visualização (AVD) e Percentual Médio Visualizado (APV). Eves recomenda reunir dados de pelo menos 10 vídeos por fonte de tráfego, somar os valores e dividir pela quantidade — esse número é a baseline daquela fonte. CTR e Impressões servem para observação em tempo real (dias após publicar); AVD e APV servem para observação de longo prazo, porque refletem se o conteúdo realmente entrega o que prometeu, não apenas se atrai cliques.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The YouTube Formula · Derral Eves</div><div class="ec-law-title">Tweaks, Não Reformas — Pequenos Ajustes Guiados por Dados</div><div class="ec-law-body">Eves descreve o processo como "analisar e ajustar": pequenos ajustes (tweaks) guiados por dados reais, não mudanças drásticas de estratégia. O exemplo do MrBeast ilustra isso — ao comparar o desempenho médio de vídeos ajudando amigos versus ajudando estranhos em necessidade, os dados mostraram 4 a 10 vezes mais inscritos nos vídeos do segundo tipo. Um pequeno ajuste de foco, guiado por dado real e não por preferência pessoal, gerou um salto desproporcional em resultado — o mesmo princípio se aplica a qualquer canal, em qualquer nicho.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The YouTube Formula · Derral Eves</div><div class="ec-law-title">Real-Time vs. Longo Prazo — Duas Janelas de Decisão Diferentes</div><div class="ec-law-body">Nos primeiros dias após publicar, CTR e Impressões indicam se o título e a capa estão funcionando bem o suficiente para o algoritmo continuar testando o vídeo em públicos maiores — ajustes de título/capa ainda são possíveis nessa janela. Depois que o vídeo estabiliza, AVD e APV comparados à baseline de longo prazo indicam se vale a pena replicar aquele formato de conteúdo em vídeos futuros. Confundir as duas janelas — reagir com dados de longo prazo a um vídeo de poucos dias, ou vice-versa — leva a decisões precipitadas ou tardias demais.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The YouTube Formula · Derral Eves</div><div class="ec-law-title">Não Compare Seu Canal com o de Outra Pessoa</div><div class="ec-law-body">Eves insiste que a comparação relevante é sempre contra a própria baseline histórica, nunca contra os números de outro criador. Fatores como nicho, tamanho de audiência, idade do canal e algoritmo de distribuição tornam qualquer comparação direta entre canais diferentes enganosa. Um CTR de 4% pode ser excelente para um canal e medíocre para outro, dependendo inteiramente do histórico daquele canal específico — a única baseline que importa é a sua.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ BIBLIOTECA ═══ -->
+`)

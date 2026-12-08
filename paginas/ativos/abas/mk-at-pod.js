@@ -1,0 +1,23 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/ativos/abas/mk-at-pod.js — aba "Print-on-Demand" do portal Criação de Ativos Digitais
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-at-pod">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('ativos', 'mk-at-pod', `<div class="ec-section mk-section" id="mk-at-pod">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">A PONTE ENTRE DIGITAL E FÍSICO</div>
+  <div class="section-title">Print-on-Demand — <em>Design Digital Vendido em Produto Físico Sem Estoque</em></div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">Printful · Printify 2025–2026</div><div class="ec-law-title">Como Funciona o Modelo Print-on-Demand</div><div class="ec-law-body">Você cria o design (digital, gráfico, ilustração, tipografia) e o aplica a produtos físicos — camisetas, canecas, capas de celular, pôsteres, moletons — através de uma plataforma de impressão sob demanda. O produto só é fabricado depois que alguém compra; a plataforma imprime, embala e envia diretamente ao cliente. Você nunca toca em estoque, nunca paga por produção antecipada, e nunca lida com logística. Printful e Printify (que se fundiram em 2024 mantendo as duas marcas) são as duas maiores plataformas do setor, com integração direta a lojas Shopify, Etsy e WooCommerce. A margem do criador é a diferença entre o preço de venda definido por você e o custo base de produção+envio cobrado pela plataforma.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Canais de Venda</div><div class="ec-law-title">Onde Vender Produtos de Print-on-Demand</div><div class="ec-law-body">Etsy: maior vitrine de descoberta orgânica para produtos de nicho — funciona bem com design ligado a hobbies, profissões ou identidades específicas (ex.: "presente para enfermeira", "camiseta para amante de gatos"). Loja própria (Shopify + Printful/Printify): mais controle de marca e margem, mas exige tráfego próprio (anúncios ou audiência já construída). Redbubble e TeePublic: marketplaces que já têm tráfego embutido — você sobe o design e eles cuidam de tudo, inclusive descoberta, mas a margem por unidade é menor que vendendo em loja própria. A estratégia mais comum entre criadores de sucesso: usar Etsy ou os marketplaces embutidos para validar quais designs vendem, depois migrar os campeões de venda para loja própria com margem maior.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Nicho</div><div class="ec-law-title">Por Que Nicho Específico Vence Design Genérico</div><div class="ec-law-body">Print-on-demand é um mercado saturado de design genérico ("Live Laugh Love" em mil variações). O que performa de forma consistente são nichos hiper-específicos com identidade forte: profissões (camisetas para enfermeiras, professores, eletricistas com piadas internas da área), hobbies (escalada, tricô, pesca, RPG de mesa), causas e identidades (frases em comunidades específicas online). Um designer que entende profundamente um nicho — porque faz parte dele — tem vantagem competitiva sobre quem tenta agradar todo mundo. A pesquisa de palavra-chave no Etsy (o que as pessoas buscam dentro do nicho escolhido) substitui a necessidade de adivinhar o que vai vender.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Escala</div><div class="ec-law-title">Multiplicar o Mesmo Design em Múltiplos Produtos</div><div class="ec-law-body">Um único design vetorial bem feito pode ser aplicado a dezenas de produtos diferentes (camiseta, caneca, ímã de geladeira, adesivo, capa de notebook) com custo de criação zero adicional — a mesma lógica de "escala infinita" dos produtos puramente digitais, aplicada ao físico. Criadores de catálogo de templates ou stock (ver abas correspondentes) frequentemente reaproveitam as mesmas artes em formato print-on-demand como canal de receita adicional. Limitação real: a margem por unidade é menor que produtos 100% digitais (custo de produção e envio existe, mesmo que você não pague antecipado), então o modelo exige maior volume de vendas para gerar a mesma receita de um e-book ou template.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ ASSINATURA DE CRIADOR ═══ -->
+`)

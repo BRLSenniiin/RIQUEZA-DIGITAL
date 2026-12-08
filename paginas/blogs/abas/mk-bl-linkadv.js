@@ -1,0 +1,23 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/blogs/abas/mk-bl-linkadv.js — aba "Link Building Avançado" do portal Blogs e SEO
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-bl-linkadv">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('blogs', 'mk-bl-linkadv', `<div class="ec-section mk-section" id="mk-bl-linkadv">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">CONSTRUÇÃO DE AUTORIDADE PROFUNDA</div>
+  <div class="section-title">Link Building Avançado — <em>DA 50+ em 18 Meses</em></div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Digital PR</div><div class="ec-law-title">Digital PR — Links de DA 70+ sem Pagar</div><div class="ec-law-body">Digital PR é criar conteúdo tão relevante e original que jornalistas e escritores de grandes publicações citam naturalmente. Formatos que funcionam: pesquisa original com dado surpreendente do nicho ("X% dos brasileiros nunca verificaram Y — pesquisa com 500 pessoas"), estudo de dados públicos com visualização inédita, índice ou ranking anual do nicho. Processo: crie o estudo, escreva release de 300 palavras com o dado mais impactante, envie para jornalistas que cobrem o nicho via LinkedIn ou email. Taxa de sucesso: 3-8% de respostas positivas geram links de sites DA 60-90. Um único link desse nível equivale a 50-100 links de guest post médio em impacto no ranqueamento. É o link building de maior ROI por peça de conteúdo produzida.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Skyscraper</div><div class="ec-law-title">Skyscraper Technique — Superar o Melhor Artigo do Nicho</div><div class="ec-law-body">Técnica de Brian Dean (Backlinko): encontre o artigo mais linkado do nicho, crie versão 2-3x melhor, contate os sites que linkam para o original e proponha substituição. Processo: use Ahrefs para encontrar artigo mais linkado (Content Explorer com filtro de links). Analise o que falta: seções ausentes, dados desatualizados, formatação ruim, exemplos genéricos. Crie versão substancialmente superior. Exporte os domínios que linkam para o original via Ahrefs. Envie email personalizado: "Vi que você linka para [artigo antigo]. Criamos uma versão atualizada com [X melhorias específicas]." Taxa de conversão: 5-20%. Em nicho de 50 domínios linkando para o original, você pode ganhar 5-10 links de qualidade de uma única campanha.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Resource Pages</div><div class="ec-law-title">Resource Pages — Links Fáceis de Qualidade</div><div class="ec-law-body">Resource pages são páginas de links úteis que muitos blogs mantêm e atualizam. Estão ativamente procurando conteúdo de qualidade para adicionar. Processo: busque no Google "seu nicho + links úteis OU recursos recomendados OU página de recursos". Avalie se a página tem DA relevante (acima de 20). Verifique se existe artigo seu que se encaixa no tema da page. Envie email curto: "Vi sua página de recursos sobre [tema]. Escrevi um guia sobre [subtema] que pode complementar seus recursos — [link]. Se achar útil para seus leitores, ficaria feliz se adicionasse." Taxa de sucesso: 10-25% — acima da média porque o site já está curado para linkar externamente. Alto volume de alvos disponíveis em qualquer nicho.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Estratégia · Menções sem Link</div><div class="ec-law-title">Menções sem Link — Converter Citações em Backlinks</div><div class="ec-law-body">Sites que mencionam sua marca ou conteúdo sem link estão a um email de distância de se tornarem backlinks. Processo: configure alertas no Google Alerts para seu nome de blog, nome dos artigos principais e brand name. Quando aparecer menção sem link, contate o autor: "Oi, vi que mencionou [X] no seu artigo [Y]. Muito obrigado pela menção! Notei que não incluiu o link — caso queira adicionar para facilitar para seus leitores, a URL é [link]." Taxa de conversão: 30-50%. As pessoas que já te mencionaram geralmente acham justo adicionar o link quando pedido diretamente. É o link building de maior ROI por hora investida — o terreno já estava preparado, você só fecha o deal.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ══ MONETIZAÇÃO AVANÇADA ══ -->
+`)
