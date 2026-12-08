@@ -1,0 +1,51 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/marketing/abas/mk-biblioteca.js — aba "Biblioteca" do portal Marketing Digital
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-biblioteca">) e o fechamento dela no fim.
+// ATENÇÃO: no site original esta aba nunca fechou uma <div>, então o bloco "Continuar aprendendo" e o rodapé do portal ficam DENTRO dela (aparecem só quando esta aba está aberta). Mantido igual de propósito.
+// Para o bloco aparecer em todas as abas: feche a <div> que falta aqui e mova o trecho final para "fim" em estrutura.js.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('marketing', 'mk-biblioteca', `<div class="ec-section mk-section" id="mk-biblioteca">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">REFERÊNCIAS ESSENCIAIS</div>
+  <div class="section-title">Os <em>19 Livros</em> que Formam um Marketeiro Completo</div>
+  <div class="ec-lib-grid">
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">This Is Marketing</div><div class="ec-lib-author">SETH GODIN · 2018</div><div class="ec-lib-body">Redefine marketing como ato de servir um grupo específico com mudança genuína. Mata a ideia de alcance máximo e defende profundidade máxima com o menor mercado viável.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">Influence</div><div class="ec-lib-author">ROBERT CIALDINI · 1984</div><div class="ec-lib-body">Os 7 princípios de persuasão: reciprocidade, escassez, autoridade, prova social, afeição, comprometimento e unidade. Base de toda comunicação persuasiva eficaz no marketing.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">Predictably Irrational</div><div class="ec-lib-author">DAN ARIELY · 2008</div><div class="ec-lib-body">Economia comportamental: como as pessoas tomam decisões de forma sistematicamente irracional. Ancoragem, gratuidade, dor de pagar, efeito de propriedade — cada capítulo é aula de pricing.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">Contagious</div><div class="ec-lib-author">JONAH BERGER · 2013</div><div class="ec-lib-body">Framework STEPPS: Social Currency, Triggers, Emotion, Public, Practical Value, Stories. Por que certas coisas espalham — e como construir esse compartilhamento intencionalmente.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">Hooked</div><div class="ec-lib-author">NIR EYAL · 2014</div><div class="ec-lib-body">O modelo de quatro fases para criar produtos e campanhas que formam hábito: Trigger → Action → Variable Reward → Investment. Essencial para retenção e engajamento de longo prazo.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">$100M Offers</div><div class="ec-lib-author">ALEX HORMOZI · 2021</div><div class="ec-lib-body">A equação do valor e como criar ofertas tão boas que seria idiota recusar. Empilhamento de bônus, garantias que invertem risco, e precificação baseada em valor entregue — não em custo.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">$100M Leads</div><div class="ec-lib-author">ALEX HORMOZI · 2023</div><div class="ec-lib-body">Os 4 canais de aquisição de leads e como dominar cada um. Lead magnets de alta conversão, outreach sistemático, e como escalar aquisição com base em dados — não esperança.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">DotCom Secrets</div><div class="ec-lib-author">RUSSELL BRUNSON · 2015</div><div class="ec-lib-body">Value Ladder, Hook-Story-Offer, Attractive Character, funis de vendas. O manual operacional do marketing digital moderno. Leitura obrigatória antes de qualquer campanha.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">Traffic Secrets</div><div class="ec-lib-author">RUSSELL BRUNSON · 2020</div><div class="ec-lib-body">Os 3 tipos de tráfego, o Sonho 100, e como aparecer onde seu cliente já está. Estratégia orgânica e paga integradas em um sistema coeso de aquisição de audiência.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">Launch</div><div class="ec-lib-author">JEFF WALKER · 2014</div><div class="ec-lib-body">Product Launch Formula: a sequência de pré-lançamento que cria antecipação e converte em picos de receita. Seed Launch, evergreen funnel e JV partnerships detalhados.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">Cashvertising</div><div class="ec-lib-author">DREW ERIC WHITMAN · 2008</div><div class="ec-lib-body">Os 8 desejos vitais do ser humano e 9 desejos secundários. Mais de 100 técnicas psicológicas de publicidade que aumentam resposta. Referência fundamental para copy e design de anúncios.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">Copywriting Secrets</div><div class="ec-lib-author">JIM EDWARDS · 2019</div><div class="ec-lib-body">31 segredos de copywriting aplicados ao digital. Fórmulas de headline, estrutura de bullets, sequências de email. Focado em implementação — cada capítulo tem template para usar imediatamente.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">The Boron Letters</div><div class="ec-lib-author">GARY HALBERT · 2013</div><div class="ec-lib-body">Cartas do maior copywriter da história para o filho, escritas da prisão. Filosofia de marketing, estratégia de copy e mentalidade de vendas que ainda dominam o mercado décadas depois.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">SPIN Selling</div><div class="ec-lib-author">NEIL RACKHAM · 1988</div><div class="ec-lib-body">Baseado em 12 anos de pesquisa com 35.000 visitas de vendas. Prova que perguntas de implicação são mais poderosas que argumentos. Mandatório para vendas consultivas e high ticket.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">The Challenger Sale</div><div class="ec-lib-author">DIXON e ADAMSON · 2011</div><div class="ec-lib-body">O perfil do vendedor que mais performa em mercados difíceis: Ensina, Adapta e Controla. Insight commercial selling como diferencial em times de vendas B2B e high ticket.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">Way of the Wolf</div><div class="ec-lib-author">JORDAN BELFORT · 2017</div><div class="ec-lib-body">O Sistema de Linha Reta: como controlar a conversa de venda do rapport ao fechamento. As 3 certezas que o cliente precisa ter e como a tonalidade muda tudo antes das palavras.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">Exactly What to Say</div><div class="ec-lib-author">PHIL M. JONES · 2017</div><div class="ec-lib-body">23 frases que falam diretamente ao subconsciente e movem decisões. Simples, testado, e aplicável imediatamente em qualquer conversa de venda — online ou offline.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">Never Split the Difference</div><div class="ec-lib-author">CHRIS VOSS · 2016</div><div class="ec-lib-body">Negociação do FBI aplicada a negócios: escuta ativa, espelhamento, rotulagem emocional e âncora acusatória. Transforma objeções em informação e fechamentos em acordos mútuos.</div></div></div>
+    <div class="ec-lib-card"><div class="ec-lib-emoji">&#x1F4D6;</div><div><div class="ec-lib-title">The Lean Startup</div><div class="ec-lib-author">ERIC RIES · 2011</div><div class="ec-lib-body">Build-Measure-Learn aplicado ao marketing: campanhas como experimentos, pivotamento baseado em dados, e velocidade de aprendizado como a única vantagem competitiva sustentável.</div></div></div>
+  </div>
+</div>
+<div class="ppage-next" style="padding-top:40px">
+  <div class="section-eyebrow">CONTINUAR APRENDENDO</div>
+  <div class="section-title">Portais <em>Relacionados</em></div>
+  <div class="ppage-next-grid">
+    <div class="ppage-next-card" onclick="openPortalPage('ecommerce')"><span class="ppage-next-emoji">&#x1F6D2;</span><div><div class="ppage-next-name">E-commerce</div><div class="ppage-next-desc">Aplique marketing em uma loja — do nicho à marca própria.</div></div></div>
+    <div class="ppage-next-card" onclick="openPortalPage('conteudo')"><span class="ppage-next-emoji">&#x1F3A5;</span><div><div class="ppage-next-name">Criação de Conteúdo</div><div class="ppage-next-desc">Marketing de conteúdo como canal de aquisição de longo prazo.</div></div></div>
+    <div class="ppage-next-card" onclick="openPortalPage('mercados')"><span class="ppage-next-emoji">&#x1F517;</span><div><div class="ppage-next-name">Mercados Digitais</div><div class="ppage-next-desc">Afiliados e SEO aplicando os mesmos princípios de persuasão.</div></div></div>
+    <div class="ppage-next-card" onclick="openPortalPage('blogs')"><span class="ppage-next-emoji">&#x1F4DD;</span><div><div class="ppage-next-name">Blogs e SEO</div><div class="ppage-next-desc">Tráfego orgânico — o canal de maior ROI no longo prazo.</div></div></div>
+  </div>
+</div>
+<footer class="footer">
+  <div class="footer-brand">Universo da Riqueza Digital</div>
+  <div class="footer-copy">CONHECIMENTO → HABILIDADE → VALOR → PATRIMÔNIO</div>
+</footer>
+</div>`)

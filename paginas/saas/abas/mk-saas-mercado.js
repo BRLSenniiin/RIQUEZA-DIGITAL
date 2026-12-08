@@ -1,0 +1,23 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/saas/abas/mk-saas-mercado.js — aba "Mercado e PMF" do portal SaaS
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-saas-mercado">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('saas', 'mk-saas-mercado', `<div class="ec-section mk-section" id="mk-saas-mercado">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">COMPETIÇÃO, POSICIONAMENTO E MOAT</div>
+  <div class="section-title">Mercado — Como <em>Competir e Vencer</em> em Qualquer Mercado</div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">The SaaS Playbook · Rob Walling</div><div class="ec-law-title">Como Competir em Mercado Maduro — Os Três Ângulos</div><div class="ec-law-body">Walling identifica três formas de vencer incumbentes: 1) Preço: se você oferece 80%+ do produto pelo metade do preço, pode ganhar adoção inicial. Walling não recomenda permanecer low-cost para sempre — use como rampa para construir base e depois suba preços. 2) Modelo de vendas: incumbentes com processo de vendas high-touch (demo obrigatória, setup fee, sem preço no site) são vulneráveis a competidor com self-serve e preço transparente. Drip oferecia trial grátis com cartão; Infusionsoft exigia setup fee de $2.000 antes de ver o produto. 3) Produto: UX moderna em mercado com código de 10–15 anos. Xero contra QuickBooks, Pipedrive contra Salesforce.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The SaaS Playbook · Rob Walling</div><div class="ec-law-title">Quanto se Preocupar com Competição — A Regra do "Olho no Próprio Papel"</div><div class="ec-law-body">Walling: "Most founders worry too much about competition." Só há duas coisas que merecem atenção: 1) High-level updates — se o competidor anuncia funding grande, feature transformadora ou pivot de posicionamento: leia e entenda o que significa para seu mercado. 2) Deals perdidos — se você está perdendo negócios para um competidor específico, descubra por quê (features? preço? SOC 2?). Ignore: detalhes de dia-a-dia do competidor (você só vê a imagem polida, não os bastidores caóticos), funding de série A (a maioria queima em 18 meses), cópias de positioning (inevitável — gerencie a mentalidade). Sua prioridade #1 é servir seus clientes, não vigiar competidores.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The SaaS Playbook · Rob Walling</div><div class="ec-law-title">Os 4 Moats Reais em SaaS — e a Falsa Proteção de Features Únicas</div><div class="ec-law-body">Walling, baseado no conceito de economic moat de Warren Buffett: 1) Integrações (network effect) — Zapier com 3.000+ integrações, incluindo APIs não-públicas. Cada integração ativada é mais um motivo para não trocar. 2) Marca forte — não logo/cores, mas reputação. Os poucos CRMs que você consegue nomear têm vantagem gigantesca sobre os outros 100. 3) Canais de tráfego próprios — SEO dominante em palavras-chave do nicho é difícil de replicar. 4) Alto custo de troca — APIs (Stripe, Twilio) exigem dev time para migrar; Slack exige buy-in de toda organização. False moat: features únicas — concorrentes copiam em meses. Features não são moat; são hamster wheel.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The SaaS Playbook · Rob Walling</div><div class="ec-law-title">Siren Songs — As 4 Distrações que Travam Crescimento</div><div class="ec-law-body">Walling lista armadilhas que fundadores perseguem quando o crescimento desacelera: 1) Traduzir o produto para outros idiomas — não é só traduzir o app, é marketing, suporte, SEO em outro idioma. Quase nunca vale. Exceção: quando a UI é para usuários finais e o produto já é vendido em inglês para os gestores. 2) White labeling — desperdiça tempo com parceiros sem distribuição. Se for enterprise sério, cobre $30K–$50K upfront. 3) Adicionar verticais cedo demais — cada novo mercado cria complexidade no produto antes da hora. 4) Subprecificar — psicológico, não logístico. Você tem medo de rejeição e não consegue ver valor no que construiu. Todas essas "soluções" evitam o problema real: PMF fraco ou canal de marketing sem escala.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ══ PRECIFICAÇÃO ══ -->
+`)

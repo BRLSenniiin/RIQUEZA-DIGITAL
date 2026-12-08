@@ -1,0 +1,22 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/patrimonio/abas/mk-pt-sucessao.js — aba "Planejamento Sucessório" do portal Patrimônio
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-pt-sucessao">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('patrimonio', 'mk-pt-sucessao', `<div class="ec-section mk-section" id="mk-pt-sucessao">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">TRANSMISSÃO DE BENS</div>
+  <div class="section-title">Planejamento Sucessório — <em>Testamento, Doação e Holding</em></div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">Direito Sucessório · Prática Notarial</div><div class="ec-law-title">Testamento vs. Doação em Vida vs. Holding — As Três Vias</div><div class="ec-law-body">Testamento: documento que só produz efeito após a morte, sujeito a inventário (mesmo que agilizado), e pode ser contestado por herdeiros necessários se violar a legítima. Doação em vida: transfere bens imediatamente, permite reserva de usufruto, mas está sujeita a colação (o valor doado é somado de volta ao patrimônio na hora da partilha, para calcular se a legítima dos demais herdeiros foi respeitada). Holding com doação de quotas: combina a agilidade da doação com a governança organizada da pessoa jurídica — mas antecipa a incidência do ITCMD, que de outra forma só ocorreria no óbito.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Direito Civil Brasileiro · Herdeiros Necessários</div><div class="ec-law-title">A Legítima — O Limite que Nenhum Planejamento Contorna</div><div class="ec-law-body">O Código Civil brasileiro reserva metade do patrimônio (a "legítima") aos herdeiros necessários — descendentes, ascendentes e cônjuge — independentemente da vontade do titular do patrimônio. A outra metade (a "porção disponível") pode ser destinada livremente, inclusive a pessoas fora da família ou instituições. Nenhuma estrutura de holding, doação ou testamento elimina esse limite legal — o planejamento sucessório organiza e otimiza a transmissão dentro dessas regras, não as contorna. Tentar burlar a legítima através de estruturas artificiais é o tipo de simulação que o CARF e o Judiciário já sinalizaram que reconhecem e revertem.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Prática de Mercado · Seguro de Vida como Ferramenta Sucessória</div><div class="ec-law-title">Seguro de Vida — A Ferramenta Sucessória Mais Subestimada</div><div class="ec-law-body">No Brasil, o valor recebido por beneficiários de seguro de vida não entra no inventário nem é tributado pelo ITCMD (por não ser considerado herança, e sim um contrato entre segurado e seguradora com beneficiário próprio) — desde que o beneficiário seja definido corretamente na apólice. Isso torna o seguro de vida uma ferramenta eficiente para gerar liquidez imediata aos herdeiros exatamente no momento em que ela é mais necessária (para pagar ITCMD sobre outros bens, por exemplo, ou custear despesas enquanto o restante do patrimônio ainda está em processo de transferência), sem passar pela demora e pelo imposto do inventário tradicional.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Fundamento · Governança Familiar</div><div class="ec-law-title">Acordo de Sócios e Protocolo Familiar — Prevenir Conflito Antes que Ele Exista</div><div class="ec-law-body">Grande parte dos conflitos sucessórios não nasce de má-fé, mas de regras ambíguas: quem decide sobre a venda de um imóvel da família? O que acontece se um herdeiro quiser vender sua parte e outro não? Um acordo de sócios bem redigido (dentro da holding) e um protocolo familiar (documento não necessariamente jurídico, mas que registra valores, expectativas e regras de convivência sobre o patrimônio) resolvem essas questões antes que se tornem disputas judiciais. Famílias com patrimônio empresarial que ignoram esse passo frequentemente veem o próprio negócio ser destruído por brigas entre a segunda ou terceira geração de herdeiros — um padrão documentado extensamente na literatura de sucessão empresarial familiar.</div></div>
+  </div>
+</div>
+</div>
+
+`)

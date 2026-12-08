@@ -1,0 +1,23 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/newsletter/abas/mk-nl-leadmagnet.js — aba "Lead Magnet e Captação" do portal Newsletter
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-nl-leadmagnet">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('newsletter', 'mk-nl-leadmagnet', `<div class="ec-section mk-section" id="mk-nl-leadmagnet">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">A PORTA DE ENTRADA</div>
+  <div class="section-title">Lead Magnet e Captação — <em>Trocando Valor Imediato por Email</em></div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">Princípio Fundamental</div><div class="ec-law-title">O Que Torna um Lead Magnet Eficaz</div><div class="ec-law-body">Lead magnet é o conteúdo gratuito oferecido em troca do email — checklist, ebook, template, mini-curso, planilha. O erro mais comum de iniciantes é criar lead magnets genéricos demais ("Guia de Marketing Digital", "Tudo Sobre IA"). Lead magnets eficazes são extremamente específicos e imediatamente acionáveis: "50 Prompts de IA para Escrever Email de Vendas" converte muito mais que "Guia de IA para Negócios", porque a pessoa sabe exatamente o que vai receber e pode usar nos próximos 5 minutos. A regra prática: o lead magnet deve resolver um micro-problema específico da sua persona — não tentar ensinar tudo sobre o assunto de uma vez.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Formatos que Convertem</div><div class="ec-law-title">Tipos de Lead Magnet por Nível de Esforço e Conversão</div><div class="ec-law-body">Checklist ou cheat sheet (esforço baixo, conversão alta): uma página com passos práticos. Fácil de produzir e fácil de consumir — a pessoa converte rápido porque o compromisso de leitura é pequeno. Template ou planilha (esforço médio, conversão alta): algo que a pessoa usa diretamente no trabalho dela, como um modelo de planejamento ou calculadora. Alto valor percebido porque economiza tempo real. Mini-curso por email (esforço alto, conversão média-alta): sequência de 3-5 emails ensinando algo específico — também serve como sequência de boas-vindas automática que já constrói relacionamento. Ebook longo (esforço alto, conversão mais baixa): geralmente converte pior que formatos mais rápidos de consumir, porque a barreira de "vou ler isso depois" é maior — e "depois" frequentemente nunca chega.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Otimização de Captação</div><div class="ec-law-title">Onde e Como Posicionar o Formulário de Captação</div><div class="ec-law-body">A localização do formulário de inscrição importa tanto quanto o lead magnet em si. Pontos de maior conversão: pop-up de saída (exit-intent) — aparece quando o visitante está prestes a sair da página, capturando atenção que seria perdida de qualquer forma. Final de artigo de blog — a pessoa já consumiu valor e está mais disposta a se comprometer. Bio de redes sociais — link fixo sempre visível. Landing page dedicada exclusivamente à inscrição, sem distrações de navegação, usada em campanhas de tráfego pago ou em bio do Instagram/TikTok. Regra prática: peça o mínimo de informação possível no formulário — apenas email, no máximo nome. Cada campo adicional reduz a taxa de conversão.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Sequência de Boas-Vindas</div><div class="ec-law-title">O Email Mais Importante que Você Vai Escrever</div><div class="ec-law-body">O primeiro email automático após a inscrição (welcome email) tem a maior taxa de abertura de toda a relação com aquele assinante — frequentemente 2-3x maior que edições regulares, porque a pessoa acabou de demonstrar interesse ativo. Esse email deve: entregar o lead magnet prometido imediatamente (sem fricção, sem esperar), apresentar quem você é e por que vale a pena continuar lendo, definir expectativa clara de frequência e formato ("toda terça, 5 minutos de leitura sobre X"), e opcionalmente fazer uma pergunta simples que gera resposta — respostas de assinantes melhoram a reputação de entregabilidade do remetente perante os provedores de email.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ CONTEÚDO E FORMATO ═══ -->
+`)

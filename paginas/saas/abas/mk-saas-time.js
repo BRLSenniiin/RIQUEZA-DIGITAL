@@ -1,0 +1,23 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/saas/abas/mk-saas-time.js — aba "Time e Escala" do portal SaaS
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-saas-time">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('saas', 'mk-saas-time', `<div class="ec-section mk-section" id="mk-saas-time">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">CRESCER SEM IMPLODIR</div>
+  <div class="section-title">Time e Escala — <em>Quando, Quem e Como Contratar</em></div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">The SaaS Playbook · Rob Walling</div><div class="ec-law-title">A Estrutura de Time por Estágio de ARR</div><div class="ec-law-body">Walling: $0–$50K ARR — founder faz tudo. Prioridade: produto e primeiros clientes, não contratar. $50K–$200K ARR — primeiro contratado: suporte ou desenvolvimento, dependendo do gargalo (se você passa mais de 20h/semana em suporte, contrate suporte; se produto está bloqueando crescimento, contrate dev). $200K–$500K ARR — time de 3–5 pessoas; começam a surgir papéis especializados (CS, marketing, dev). $500K+ ARR — primeiros gestores; você começa a gerenciar gerentes. Walling adverte: contratar antes da hora queima caixa e cria complexidade. "Hire slowly and grow efficiently" é a mantra que diferencia Castos de uma startup que gastou seed money em salários antes de ter tração.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The SaaS Playbook · Rob Walling</div><div class="ec-law-title">Cofundador — Precisar ou Não</div><div class="ec-law-body">Walling: "Not having a cofounder is not a death sentence for your startup." Muitos SaaS de sucesso foram construídos por founders solos (Basecamp teve um founder técnico por anos, Zapier tinha três cofundadores mas muitos não). A questão real: o que você não sabe fazer que é crítico para o sucesso do seu SaaS específico? Se você é técnico e o gargalo é distribuição, um cofundador de marketing pode ser valioso. Se você é de vendas e o gargalo é produto, um cofundador técnico. Se você consegue contratar ou aprender essas habilidades, um cofundador pode criar mais complicação do que solução (decisões compartilhadas, equity dividido, potencial de conflito). A vantagem do cofundador: responsabilidade mútua, habilidades complementares, suporte emocional nos momentos difíceis.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The SaaS Playbook · Rob Walling</div><div class="ec-law-title">Equity, Stock Options e Profit Sharing — O Que Usar</div><div class="ec-law-body">Walling: para SaaS bootstrapped, equity é raro — você não tem investidores pedindo para diluir. Profit sharing é mais comum e mais alinhado: funcionários recebem % do lucro, criando alinhamento direto sem complicações de cap table. Vesting é recomendado mesmo sem investimento externo — evita que um cofundador ou funcionário inicial saia cedo com % da empresa. Para primeiros contratados críticos, phantom equity ou LTIP (Long-Term Incentive Plan) podem funcionar: não é equity real, mas o funcionário recebe bônus baseado em valuation em evento de liquidez. Simplicidade é a regra — cap tables complicados antes do primeiro $1M ARR são desnecessários e criam problemas.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The SaaS Playbook · Rob Walling</div><div class="ec-law-title">Contratar Gestores — O Maior Salto de Complexidade</div><div class="ec-law-body">Walling: contratar o primeiro gestor é um momento de inflexão. Você passa de gerenciar tarefas para gerenciar pessoas que gerenciam tarefas — habilidade completamente diferente. Sinais de que é hora: você está limitando o crescimento por falta de capacidade de execução, não por falta de direção estratégica. O erro mais comum: contratar gestores para "me libertar" antes de ter processos documentados. Sem processo, o gestor não tem o que gerir. Walling: documente os processos que o gestor vai assumir antes de contratá-lo. Um gestor que chega sem processo vai ou criar caos reinventando a roda, ou ficar ocioso esperando direção constante — nenhum dos dois é escalável.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ══ SAÍDA E VALUATION ══ -->
+`)

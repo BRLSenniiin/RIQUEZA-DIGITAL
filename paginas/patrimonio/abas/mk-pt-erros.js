@@ -1,0 +1,24 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/patrimonio/abas/mk-pt-erros.js — aba "Erros Fatais" do portal Patrimônio
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-pt-erros">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('patrimonio', 'mk-pt-erros', `<div class="ec-section mk-section" id="mk-pt-erros">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">DIAGNÓSTICO</div>
+  <div class="section-title">Os <em>6 Erros Fatais</em> do Planejamento Patrimonial</div>
+  <div class="ec-erro-list">
+    <div class="ec-erro-item"><div class="ec-erro-n">01</div><div><div class="ec-erro-title">Estruturar Holding Sem Substância Econômica Real</div><div class="ec-erro-desc">O CARF (Conselho Administrativo de Recursos Fiscais) já sinalizou repetidamente que holdings "de papel", sem operação real e criadas apenas para reduzir imposto, são classificadas como simulação — o que pode gerar cobrança retroativa de Imposto de Renda como pessoa física (até 27,5%) mais multas.</div><div class="ec-erro-fix">Toda holding precisa ter substância econômica documentada: atividade real de gestão, contabilidade regular, e razão de existir além da economia fiscal pura.</div></div></div>
+    <div class="ec-erro-item"><div class="ec-erro-n">02</div><div><div class="ec-erro-title">Esperar Demais para Planejar a Sucessão</div><div class="ec-erro-desc">Com a progressividade do ITCMD (2% a 8%) tornada obrigatória pela reforma tributária, cada ano de atraso no planejamento sucessório pode representar diferença significativa de imposto pago — famílias que esperam até o óbito para transferir patrimônio pagam mais do que as que planejam a doação parcelada em vida.</div><div class="ec-erro-fix">Trate o planejamento sucessório como parte do planejamento patrimonial desde o início — não como algo a se pensar "quando for mais velho".</div></div></div>
+    <div class="ec-erro-item"><div class="ec-erro-n">03</div><div><div class="ec-erro-title">Confundir Estrutura Jurídica com Blindagem Retroativa</div><div class="ec-erro-desc">Transferir bens para uma holding depois que já existe processo judicial ou dívida relevante contra o titular é reconhecido pela Justiça como fraude contra credores, sendo revertido — a estrutura não protege o que já está em risco no momento da criação.</div><div class="ec-erro-fix">Estruture a proteção patrimonial preventivamente, anos antes de qualquer risco concreto se materializar, nunca como reação a um problema já existente.</div></div></div>
+    <div class="ec-erro-item"><div class="ec-erro-n">04</div><div><div class="ec-erro-title">Ignorar a Legítima ao Planejar a Sucessão</div><div class="ec-erro-desc">Tentar destinar mais da metade do patrimônio fora da legítima dos herdeiros necessários (descendentes, ascendentes, cônjuge) através de doações ou testamento é passível de contestação judicial e anulação parcial, gerando exatamente o litígio familiar que o planejamento deveria evitar.</div><div class="ec-erro-fix">Calcule sempre a porção disponível real antes de planejar doações ou testamento — um advogado especializado em sucessões faz essa conta com precisão.</div></div></div>
+    <div class="ec-erro-item"><div class="ec-erro-n">05</div><div><div class="ec-erro-title">Confundir Riqueza Visível com Patrimônio Real</div><div class="ec-erro-desc">Gastar para parecer rico (carros, viagens, consumo conspícuo) na mesma proporção em que a renda cresce impede a acumulação de patrimônio real — como Housel documenta, muita gente com aparência de riqueza tem patrimônio líquido baixo ou negativo.</div><div class="ec-erro-fix">Meça o próprio progresso pelo patrimônio líquido acumulado e investido, nunca pelo padrão de consumo — seu ou de quem você está comparando inconscientemente.</div></div></div>
+    <div class="ec-erro-item"><div class="ec-erro-n">06</div><div><div class="ec-erro-title">Concentração Total num Único País ou Classe de Ativo</div><div class="ec-erro-desc">Patrimônio 100% concentrado em imóveis no Brasil, ou 100% em ações brasileiras, fica exposto integralmente a qualquer crise setorial, cambial ou regulatória doméstica — sem nenhuma camada de proteção contra risco sistêmico local.</div><div class="ec-erro-fix">Diversifique geograficamente (parte do patrimônio fora do Brasil, devidamente declarada) e entre classes de ativo diferentes — a diversificação é a única proteção gratuita contra risco que ninguém consegue prever com precisão.</div></div></div>
+  </div>
+</div>
+</div>
+
+`)

@@ -1,0 +1,23 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/saas/abas/mk-saas-exit.js — aba "Saída e Valuation" do portal SaaS
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-saas-exit">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('saas', 'mk-saas-exit', `<div class="ec-section mk-section" id="mk-saas-exit">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">O EVENTO DE LIQUIDEZ</div>
+  <div class="section-title">Saída e Valuation — <em>Como SaaS São Avaliados e Vendidos</em></div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">The SaaS Playbook · Rob Walling</div><div class="ec-law-title">A Matemática da Valuation de SaaS</div><div class="ec-law-body">Walling: a valuation de um SaaS é tipicamente expressa como múltiplo da receita anual (ARR), não do lucro. Fatores que aumentam o múltiplo: crescimento acelerado (30%+ YoY), NRR acima de 100%, baixo churn, diversificação de canais de aquisição, baixo risco de plataforma (não depende de único canal), produto bem documentado e time que vai ficar. Fatores que reduzem: crescimento flat, dependência de fundador (key-man risk), concentração de clientes (top 3 clientes = 50%+ da receita), churn alto. Empresas com $1M–$2M ARR crescendo saudavelmente vendem tipicamente por 4–8× ARR. Empresas com NRR &gt;120% e crescimento acelerado podem ultrapassar 8–12× ARR.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The SaaS Playbook · Rob Walling</div><div class="ec-law-title">Como Preparar Seu SaaS para Venda — 18 Meses Antes</div><div class="ec-law-body">Walling: a preparação para venda começa 18 meses antes, não 30 dias antes. Etapas: 1) Documente todos os processos operacionais — compradores pagam prêmio por negócios que rodam sem o fundador. 2) Reduza key-man risk — transfira relacionamentos de clientes para CS, não mantenha todos no seu email pessoal. 3) Diversifique canais — negócio dependente de 100% de SEO assusta compradores pós-Google updates. 4) Melhore métricas de saúde — 12 meses de crescimento consistente antes de vender maximiza o múltiplo. 5) Limpe finanças — separe despesas pessoais de empresariais com clareza total. 6) Conecte-se com brokers como Empire Flippers, FE International ou Acquire.com antes de estar pronto — construa relacionamento antecipado.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">The SaaS Playbook · Rob Walling</div><div class="ec-law-title">TinySeed e MicroConf — O Ecossistema Bootstrapped</div><div class="ec-law-body">Walling criou a TinySeed (acelerador bootstrapper-friendly) e a MicroConf (maior comunidade de fundadores SaaS não-VC) após vender a Drip. TinySeed investe $120K–$756K em troca de 10–15% equity — diferente de VC, não exige crescimento para IPO e permite o fundador manter controle. Empresas como Castos (podcast hosting, grew de $100K ARR com $120K de TinySeed), Customer.io (email automation SaaS, levantou $250K em 2012 sem caminho VC, hoje eight-figure). A lição de Walling: funding não é binário entre zero e VC. Um pequeno capital sem pressão de liquidez de bilhão pode ser o catalisador certo para o estágio certo. O mais importante: a decisão de levantamento deve depender do uso do capital, não do ego do fundador.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Building Multi-Tenant SaaS Architectures · Tod Golding</div><div class="ec-law-title">Arquitetura Multi-Tenant — A Fundação Técnica que Protege Margens</div><div class="ec-law-body">Golding (AWS): a arquitetura multi-tenant é o que permite ao SaaS servir múltiplos clientes com uma única instância de infraestrutura, mantendo isolamento de dados e configuração. Modelos: 1) Silo — cada cliente tem infraestrutura dedicada (alto custo, máximo isolamento). 2) Pool — todos os clientes compartilham recursos (baixo custo, complexidade de isolamento). 3) Bridge — híbrido por plano de preço. O impacto na margem é direto: SaaS com arquitetura pool bem projetada tem custo de servir o Nº 1000 cliente essencialmente igual ao custo de servir o Nº 1. SaaS com silo completo multiplica custo por cliente. Decidir a arquitetura cedo é crítico — migração depois de $1M ARR é cara e arriscada.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ══ ERROS FATAIS ══ -->
+`)

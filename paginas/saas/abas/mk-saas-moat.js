@@ -1,0 +1,24 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/saas/abas/mk-saas-moat.js — aba "Moat e Competição" do portal SaaS
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-saas-moat">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('saas', 'mk-saas-moat', `<div class="ec-section mk-section" id="mk-saas-moat">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">DEFESA E POSICIONAMENTO</div>
+  <div class="section-title">Moat e Posicionamento — Como <em>Construir Vantagens que Duram</em></div>
+  <div class="ec-checklist">
+    <div class="ec-check-item"><span class="ec-check-n">01</span><div><div class="ec-check-label">Integrações como Network Effect — O Moat Mais Poderoso para Bootstrapped</div><div class="ec-check-desc">Walling: Zapier com 3.000+ integrações, incluindo APIs não-públicas, criou um moat que competidores levam anos para replicar. Para SaaS menor, a mesma lógica se aplica: cada integração ativada pelo cliente coloca mais dados dentro do seu sistema e aumenta o custo de migração para outro produto. Estratégia: identifique quais tools o seu ICP já usa (CRM, email, analytics, etc.) e construa integrações com as top 5. Cada integração publicada em marketplaces (Zapier, Make, HubSpot) também é canal de aquisição — prospects descobrem seu produto procurando integração para tool que já usam.</div></div></div>
+    <div class="ec-check-item"><span class="ec-check-n">02</span><div><div class="ec-check-label">Posicionamento — A Arma Que a Maioria Ignora</div><div class="ec-check-desc">Walling indica "Obviously Awesome" de April Dunford como o melhor livro de posicionamento para SaaS. Posicionamento não é tagline — é a decisão de com quem você compete, para quem você é melhor e por quê. Exemplo de moat via posicionamento: DAM software que poderia servir qualquer empresa decide focar exclusivamente em museus, fala a linguagem de "collections management" e integra com as ferramentas verticais desse mundo. Resultado: impossível de replicar facilmente por um competidor horizontal, porque você conhece o cliente mais profundamente que qualquer concorrente.</div></div></div>
+    <div class="ec-check-item"><span class="ec-check-n">03</span><div><div class="ec-check-label">SEO como Canal e Moat Simultâneos</div><div class="ec-check-desc">Walling: um amigo com SaaS em mercado superlotado tem 500.000 visitantes únicos/mês porque domina SEO no nicho. Mesmo com produto commoditizado, a propriedade do canal orgânico é defensável. SEO é lento de construir (12–18 meses para ver resultado real) mas também lento de replicar — um competidor que quer tomar sua posição leva o mesmo tempo. Caveat de Walling: algoritmos mudam e podem derrubar negócios overnight que dependem apenas de SEO. Diversifique para 2–3 canais quando o SEO estiver funcionando.</div></div></div>
+    <div class="ec-check-item"><span class="ec-check-n">04</span><div><div class="ec-check-label">Switching Costs — Projete o Produto Para Ser Difícil de Deixar</div><div class="ec-check-desc">Walling: Stripe e Twilio têm switching cost alto porque trocar exige dev time significativo. Slack exige buy-in de toda a organização. Ferramentas de social media scheduling têm switching cost baixo — não há histórico crítico nem workflow complexo para recriar. Ao projetar seu SaaS, pergunte: o que tornaria nossa ferramenta difícil de substituir? Dados históricos únicos, workflows configurados pelo cliente, integrações profundas, relatórios customizados — tudo isso aumenta switching cost. Alto switching cost = menor churn + maior poder de precificação ao longo do tempo.</div></div></div>
+    <div class="ec-check-item"><span class="ec-check-n">05</span><div><div class="ec-check-label">Marca — O Que as Pessoas Falam Quando Você Não Está na Sala</div><div class="ec-check-desc">Walling: "Your brand is your reputation — it's what people say about your company when you're not around." Em um mercado com centenas de CRMs, você provavelmente consegue nomear 5–6. Esses são os que têm marca forte. Ter marca significa ser "no set" de opções consideradas quando o prospect decide avaliar produtos — sem isso, você não é sequer comparado. Marca não se compra: é resultado de anos de consistência, qualidade de produto, posicionamento claro e presença nas conversas do mercado. Comunidade, conteúdo e casos de sucesso públicos são os principais aceleradores de marca para SaaS bootstrapped.</div></div></div>
+  </div>
+</div>
+</div>
+
+<!-- ══ TIME E ESCALA ══ -->
+`)
