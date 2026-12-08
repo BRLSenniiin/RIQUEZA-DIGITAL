@@ -1,0 +1,23 @@
+// ══════════════════════════════════════════════════════════════════════════
+// paginas/impressao3d/abas/mk-i3-hardware.js — aba "Hardware" do portal Impressão 3D
+// ══════════════════════════════════════════════════════════════════════════
+// QUANDO MEXER: para editar o conteúdo desta aba. Só ela é baixada quando a pessoa clica no botão dela.
+// COMO: edite o HTML entre as crases (`...`). Mantenha a primeira tag (<div class="ec-section mk-section" id="mk-i3-hardware">) e o fechamento dela no fim.
+// NÃO use crases (`) nem a sequência ${ dentro do texto.
+// ══════════════════════════════════════════════════════════════════════════
+
+ABA('impressao3d', 'mk-i3-hardware', `<div class="ec-section mk-section" id="mk-i3-hardware">
+<div class="section" style="padding-top:40px">
+  <div class="section-eyebrow">A MÁQUINA QUE PRODUZ O PRODUTO</div>
+  <div class="section-title">Hardware — <em>FDM vs. Resina e Como Escolher sua Primeira Impressora</em></div>
+  <div class="ec-law-grid">
+    <div class="ec-law-card"><div class="ec-law-source">Tecnologia FDM</div><div class="ec-law-title">Impressão por Filamento — A Porta de Entrada</div><div class="ec-law-body">FDM (Fused Deposition Modeling) é a tecnologia mais comum e acessível: um filamento de plástico é aquecido e depositado camada por camada para construir o objeto. É ideal para peças funcionais, maiores e mais resistentes — suportes, organizadores, peças mecânicas, protótipos. As impressoras de entrada mais recomendadas em 2025 incluem a linha Bambu Lab (melhor relação velocidade, facilidade de uso e qualidade de impressão out-of-the-box) e a Creality Ender 3 (mais barata, exige mais ajuste manual mas tem comunidade enorme de suporte). Faixa de preço: de R$1.200 (entrada, mais trabalho de calibração) a R$4.000+ (Bambu Lab, praticamente plug-and-play).</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Tecnologia Resina</div><div class="ec-law-title">Impressão por Resina — Detalhe Fino e Acabamento Superior</div><div class="ec-law-body">Impressoras de resina (SLA/MSLA) usam luz UV para curar resina líquida camada por camada, produzindo detalhes muito mais finos que FDM — ideal para miniaturas de RPG, joias, peças com texto pequeno ou geometria complexa. A Elegoo Saturn é uma das referências mais recomendadas na faixa de entrada a intermediária. O processo exige mais cuidado: a resina líquida não curada é tóxica e exige ventilação adequada e luvas, a pós-produção envolve lavagem em álcool isopropílico e cura adicional sob luz UV, e o custo por mililitro de resina é mais alto que o custo por grama de filamento FDM. Para quem foca em miniaturas detalhadas e vende para o nicho de RPG e wargame, resina é geralmente a escolha técnica correta apesar do custo e complexidade extras.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Decisão Prática</div><div class="ec-law-title">Qual Tecnologia Escolher para Seu Nicho</div><div class="ec-law-body">A escolha entre FDM e resina deve ser guiada pelo produto final, não por preferência abstrata. Se o objetivo é peças funcionais, maiores, ou produção em maior volume com menor custo por peça (organizadores, suportes, peças de reposição, produtos utilitários), FDM é a escolha correta. Se o objetivo é miniaturas detalhadas, joias, ou qualquer peça onde o acabamento visual fino é o principal valor percebido pelo cliente, resina compensa o custo e trabalho extra. Muitos makers sérios eventualmente possuem as duas tecnologias para atender diferentes linhas de produto — mas começar com apenas uma, dominá-la completamente, e só então expandir é a abordagem mais sustentável financeiramente.</div></div>
+    <div class="ec-law-card"><div class="ec-law-source">Manutenção e Operação</div><div class="ec-law-title">O Que Ninguém Conta Sobre Manter uma Impressora Funcionando</div><div class="ec-law-body">Impressoras 3D, especialmente as de entrada, exigem manutenção regular que impacta diretamente a viabilidade comercial: nivelamento da mesa antes de cada impressão ou periodicamente (impressoras mais novas com nivelamento automático reduzem esse atrito), limpeza do bico de extrusão que entope com uso, substituição de peças de desgaste (correias, bicos, placas de construção), e calibração de temperatura específica para cada tipo de filamento. Para um negócio sério, é importante calcular esse tempo de manutenção e taxa de falha de impressão (peças que saem com defeito e precisam ser refeitas) como custo operacional real, não apenas o custo do material gasto.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ SOFTWARE E FATIAMENTO ═══ -->
+`)
